@@ -9,7 +9,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.jtgflix"
+        applicationId = "com.example.midnight"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
