@@ -71,7 +71,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         setupVirtualCursor()
-        webView.loadUrl("https://jtgflix.xyz/") // 
+        webView.loadUrl("https://midnight-stream-beta.vercel.app/") // 
     }
 
     private fun setupVirtualCursor() {
